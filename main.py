@@ -3,6 +3,8 @@ from model import get_response
 
 app = FastAPI()
 
+#mahesh - updated file
+
 @app.get("/")
 def root():
     return {"message": "LLM FastAPI is running"}
